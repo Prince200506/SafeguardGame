@@ -2,6 +2,8 @@
 
 **▶ Showcase page: https://prince200506.github.io/SafeguardGame/**
 
+> Branches: `main` holds the game build and source files; `gh-pages` holds only the showcase web page.
+
 A first-person shooter built in Unity for **ECE3200 Video Game Design** at CUHK-Shenzhen (Dec 2024), made by Lin Shan and Zihan Wang.
 
 A candidate is giving a campaign speech, and assassins are hiding in the crowd. You are the guard who has to get the speaker to the final stage alive.
