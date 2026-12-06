@@ -92,6 +92,9 @@
   .shot .ph { position: absolute; inset: 0; display: grid; place-items: center; font-family: var(--pixel); font-size: 10px; color: var(--muted); text-align: center; padding: 10px; }
   .shot img + .ph { display: none; }
 
+  .video-frame { margin-top: 26px; border: 3px solid var(--line); box-shadow: 6px 6px 0 rgba(31,36,48,.12); background: #000; aspect-ratio: 16 / 9; }
+  .video-frame video { width: 100%; height: 100%; display: block; }
+
   /* controls */
   .keys { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); margin-top: 30px; }
   .key { display: flex; gap: 14px; align-items: center; background: #fff; border: 3px solid var(--line); padding: 12px 14px; }
@@ -124,6 +127,7 @@
   <div class="cta">
     <a class="btn primary" href="#gameplay">▶ How it plays</a>
     <a class="btn" href="#tech">⚙ Under the hood</a>
+    <a class="btn" href="https://github.com/Prince200506/SafeguardGame/archive/refs/heads/release.zip">⬇ Windows build</a>
     <a class="btn" href="https://github.com/Prince200506/SafeguardGame">⌂ Repository</a>
   </div>
   <div class="hud" aria-hidden="true">
@@ -134,6 +138,15 @@
 </header>
 
 <main>
+
+  <section id="watch" style="padding-bottom:0">
+    <h2>Watch It<small>20 seconds of real gameplay.</small></h2>
+    <div class="video-frame">
+      <video controls muted loop playsinline preload="metadata" poster="showcase/gameplay-poster.jpg">
+        <source src="showcase/gameplay.mp4" type="video/mp4">
+      </video>
+    </div>
+  </section>
 
   <section id="gameplay">
     <h2>The Mission<small>Course project for ECE3200 Video Game Design at CUHK-Shenzhen, built in Unity by a two-person team.</small></h2>
