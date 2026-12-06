@@ -2,7 +2,7 @@
 
 **▶ Showcase page: https://prince200506.github.io/SafeguardGame/**
 
-> Branches: `main` holds the game build and source files; `gh-pages` holds only the showcase web page.
+> Branches: `main` holds this README and the course presentation; [`release`](https://github.com/Prince200506/SafeguardGame/tree/release) holds the playable Windows build ([download ZIP](https://github.com/Prince200506/SafeguardGame/archive/refs/heads/release.zip), then run `To Be The Best Guard.exe`); `gh-pages` holds the showcase page.
 
 A first-person shooter built in Unity for **ECE3200 Video Game Design** at CUHK-Shenzhen (Dec 2024), made by Lin Shan and Zihan Wang.
 
